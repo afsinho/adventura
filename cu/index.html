@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Cassino PG - Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🎰 Cassino PG Demo</h1>
+  <p>Saldo: <span id="saldo">R$ 1000</span></p>
+</header>
+
+<main>
+  <h2>Jogos da PG</h2>
+
+  <div class="jogos">
+    <div class="jogo" onclick="abrirJogo('Fortune Tiger')">
+      <img src="https://i.imgur.com/8QfQYkZ.png" alt="Fortune Tiger">
+      <span>Fortune Tiger</span>
+    </div>
+
+    <div class="jogo" onclick="abrirJogo('Fortune Ox')">
+      <img src="https://i.imgur.com/ZQZ6ZpA.png" alt="Fortune Ox">
+      <span>Fortune Ox</span>
+    </div>
+
+    <div class="jogo" onclick="abrirJogo('Mahjong Ways')">
+      <img src="https://i.imgur.com/6GkJ4rG.png" alt="Mahjong Ways">
+      <span>Mahjong Ways</span>
+    </div>
+  </div>
+</main>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <h2 id="nomeJogo"></h2>
+    <p>Aposta simulada: R$ 50</p>
+    <button onclick="jogar()">JOGAR</button>
+    <button class="fechar" onclick="fechar()">FECHAR</button>
+    <p id="resultado"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
